@@ -1,0 +1,62 @@
+{
+  "n_total": 229,
+  "n_by_type": {
+    "자치구": 69,
+    "시": 78,
+    "군": 82
+  },
+  "n_observed_price": 198,
+  "n_converted_price": 31,
+  "n_variables_raw": 30,
+  "price_min": {
+    "sgg": "전북 진안군",
+    "price": 200,
+    "bags_per_hour": 49
+  },
+  "price_max": {
+    "sgg": "경북 포항시",
+    "price": 900,
+    "bags_per_hour": 10
+  },
+  "price_ratio": 4.5,
+  "intuition_corr": {
+    "인구밀도": 0.652,
+    "1인당 하루 배출량": -0.427
+  },
+  "type_medians": {
+    "자치구": {
+      "price20": 620.0,
+      "cost_per_ton": 212322.55,
+      "burden_pct": 51.31,
+      "revenue_pc": 15576.3,
+      "cost_pc": 27916.04,
+      "elderly_pct": 19.33,
+      "grant_share_pct": 16.4,
+      "density": 8696.68,
+      "waste_kg_pc_day": 0.38
+    },
+    "시": {
+      "price20": 510.0,
+      "cost_per_ton": 343910.82,
+      "burden_pct": 24.36,
+      "revenue_pc": 15249.62,
+      "cost_pc": 59932.56,
+      "elderly_pct": 19.45,
+      "grant_share_pct": 30.81,
+      "density": 577.78,
+      "waste_kg_pc_day": 0.48
+    },
+    "군": {
+      "price20": 380.0,
+      "cost_per_ton": 514164.98,
+      "burden_pct": 11.99,
+      "revenue_pc": 11903.44,
+      "cost_pc": 102250.89,
+      "elderly_pct": 35.79,
+      "grant_share_pct": 44.24,
+      "density": 64.8,
+      "waste_kg_pc_day": 0.53
+    }
+  },
+  "ratio_cost_per_ton_gun_vs_gu": 2.42
+}

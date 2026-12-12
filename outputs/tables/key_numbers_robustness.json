@@ -1,0 +1,91 @@
+{
+  "robustness": {
+    "전체 229곳|주민부담률": 0.818,
+    "전체 229곳|교부세·조정교부금 비중": -0.71,
+    "전체 229곳|1인당 수거·처리비": -0.623,
+    "관측가격 198곳 (환산 31곳 제외)|주민부담률": 0.809,
+    "관측가격 198곳 (환산 31곳 제외)|교부세·조정교부금 비중": -0.705,
+    "관측가격 198곳 (환산 31곳 제외)|1인당 수거·처리비": -0.611,
+    "6개 시도 제외 187곳|주민부담률": 0.771,
+    "6개 시도 제외 187곳|교부세·조정교부금 비중": -0.678,
+    "6개 시도 제외 187곳|1인당 수거·처리비": -0.501,
+    "시도 안 백분위 순위|주민부담률": 0.526,
+    "시도 안 백분위 순위|인구밀도": 0.427,
+    "시도 안 백분위 순위|고령인구 비율": -0.298
+  },
+  "r2_sido_dummies": 0.575,
+  "seoul_incheon_gu_n": 33,
+  "ratio_cost_per_ton_gun_vs_seoul_incheon_gu": 1.93,
+  "notice_price_match": 172,
+  "gu_disposal_by_sido": {
+    "광주": {
+      "n": 5,
+      "disposal_share_median": 11.0,
+      "disposal_cost_per_ton_median": 16381.1,
+      "burden_median": 78.9
+    },
+    "대구": {
+      "n": 7,
+      "disposal_share_median": 9.4,
+      "disposal_cost_per_ton_median": 14800.9,
+      "burden_median": 58.2
+    },
+    "대전": {
+      "n": 5,
+      "disposal_share_median": 7.1,
+      "disposal_cost_per_ton_median": 12481.0,
+      "burden_median": 61.1
+    },
+    "부산": {
+      "n": 15,
+      "disposal_share_median": 7.1,
+      "disposal_cost_per_ton_median": 10248.1,
+      "burden_median": 66.9
+    },
+    "서울": {
+      "n": 25,
+      "disposal_share_median": 42.6,
+      "disposal_cost_per_ton_median": 104983.5,
+      "burden_median": 38.1
+    },
+    "울산": {
+      "n": 4,
+      "disposal_share_median": 11.1,
+      "disposal_cost_per_ton_median": 15509.1,
+      "burden_median": 72.6
+    },
+    "인천": {
+      "n": 8,
+      "disposal_share_median": 39.1,
+      "disposal_cost_per_ton_median": 117186.1,
+      "burden_median": 56.0
+    }
+  },
+  "busan_over_100": [
+    {
+      "sgg": "동래구",
+      "burden_pct": 108.3
+    },
+    {
+      "sgg": "해운대구",
+      "burden_pct": 116.2
+    }
+  ],
+  "waste_top": {
+    "sgg": "강원 태백시",
+    "kg": 1.69
+  },
+  "price_change": {
+    "인상": 39,
+    "유지": 149,
+    "인하": 4,
+    "비교 가능": 192,
+    "인하 지역": [
+      "경기 군포시",
+      "경남 진주시",
+      "부산 남구",
+      "부산 사상구"
+    ]
+  },
+  "rho_change_vs_price2024": 0.021
+}

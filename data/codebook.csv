@@ -1,0 +1,43 @@
+﻿column,설명,단위,출처 또는 계산식,비고
+sido,시도,,,
+sgg,시군구,,,
+type,유형 (자치구·시·군),,,
+capital_area,수도권 여부 (1/0),,,
+gangwon_border,강원 접경 5군 (1/0),,접경지역 지원 특별법 시행령 제2조,
+price20,20L 봉투 가격,원,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,20L 판매 기록이 없는 31곳은 리터당 판매단가×20
+price_source,가격 출처 (관측/환산),,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,
+price_grade,가격 신뢰 등급 A~D,,"collect_price.py가 고시가격과 대조해 계산, 양산은 data/manual/price_grade_override.csv","A: 관측+고시가격 일치(172), B: 관측·불일치(25), C: 환산(31), D: 품목 의심(1)"
+price_note,가격 검증 메모,,data/manual/price_notes.csv (조례·가격표를 사람이 확인),
+notice_price20,표준데이터 20L 고시가격,원,공공데이터포털 전국종량제봉투가격표준데이터 (data/raw의 20L 추출본),한 지역에 20L 가격이 여러 개면 / 로 구분. 기준일 2025~26년
+notice_date,고시가격 기준일,,공공데이터포털 전국종량제봉투가격표준데이터,
+p20_2021,20L 평균단가 2021,원,「2021 쓰레기 종량제 현황」,
+p20_2022,20L 평균단가 2022,원,「2022 쓰레기 종량제 현황」,
+p20_2023,20L 평균단가 2023,원,「2023 쓰레기 종량제 현황」,
+p20_2024,20L 평균단가 2024,원,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,
+population,인구,명,환경부 「2024 전국 폐기물 발생 및 처리현황」 1-나 관리구역 현황,
+area_km2,면적,㎢,환경부 「2024 전국 폐기물 발생 및 처리현황」 1-나 관리구역 현황,관리구역 면적
+pop65,65세 이상 인구,명,행정안전부 주민등록인구현황 (2024.12),1세별 인구 중 65세 이상 총인구수 합계
+waste_ton,종량제 혼합배출량,톤/년,환경부 「2024 전국 폐기물 발생 및 처리현황」,
+landfill_pct,혼합배출 매립비율,%,환경부 「2024 전국 폐기물 발생 및 처리현황」,
+burden_pct,주민부담률,%,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,표 1-다 값을 그대로 사용 (종량제 수입 ÷ 수거·처리비용)
+bag_revenue_mil,종량제 수입 (봉투 판매수입),백만원,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,
+cost_mil,수거·처리비용,백만원,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,
+disposal_share_pct,수거·처리비 중 처리비 비중,%,환경부·한국환경공단 「2024 쓰레기 종량제 현황」,광역시가 처리하는 지역은 낮게 나옴
+fiscal_indep_pct,재정자립도,%,행정안전부 지방재정365 (2024 최종예산),
+fiscal_autonomy_pct,재정자주도,%,행정안전부 지방재정365 (2024 최종예산),
+income_avg_10k,주민 1인당 평균 총급여,만원,국세청 국세통계 4-2-15 (2024년 귀속),주소지 기준
+vehicles,수거차량,대,환경부 「2024 전국 폐기물 발생 및 처리현황」,3-나-1 총계
+clean_own_budget_pct,청소예산 중 자체예산 비중,%,환경부 「2024 전국 폐기물 발생 및 처리현황」,4-나-1
+clean_fee_pct,청소예산 중 세입 수수료 비중,%,환경부 「2024 전국 폐기물 발생 및 처리현황」,4-나-1
+density,[파생] 인구밀도,명/㎢,population ÷ area_km2,
+elderly_pct,[파생] 고령인구 비율,%,pop65 ÷ population × 100,
+waste_kg_pc_day,[파생] 1인당 하루 배출량,kg,waste_ton × 1000 ÷ population ÷ 366,
+cost_per_ton,[파생] 톤당 수거·처리비용,원,cost_mil × 10⁶ ÷ waste_ton,
+revenue_pc,[파생] 1인당 봉투 판매수입,원/년,bag_revenue_mil × 10⁶ ÷ population,
+cost_pc,[파생] 1인당 수거·처리비,원/년,cost_mil × 10⁶ ÷ population,
+subsidy_pc,[파생] 1인당 세금 보조액,원/년,(cost_mil − bag_revenue_mil) × 10⁶ ÷ population,
+collect_cost_per_ton,[파생] 톤당 순수 수거비용,원,cost_per_ton × (1 − disposal_share_pct/100),
+grant_share_pct,[파생] 교부세·조정교부금 비중,%,fiscal_autonomy_pct − fiscal_indep_pct,= (지방교부세+조정교부금) ÷ 일반회계 예산
+area_per_vehicle,[파생] 차량 1대당 관할 면적,㎢,area_km2 ÷ vehicles,
+observed_price,[구분] 20L 가격 관측 여부,,price_source == 20L 평균단가,
+metro_disposal,[구분] 처리비가 구·군 통계에 덜 잡히는 6개 시도,,부산·대구·광주·대전·울산·제주,

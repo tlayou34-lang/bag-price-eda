@@ -6,11 +6,11 @@
 
 ## 팀 구성과 역할
 
-| 이름 | 역할 |
-|---|---|
-| 심기훈 (20211479, 조장) | 전체 총괄, 데이터 수집, 데이터 분석 |
-| 김관률 (20243692) | 데이터 수집 |
-| 김경택 (20231445) | 데이터 분석 |
+| 이름 | 역할 | 저장소 |
+|---|---|---|
+| 심기훈 (20211479, 조장) | 전체 총괄, 데이터 수집, 데이터 분석 | [tlayou34-lang/bag-price-eda](https://github.com/tlayou34-lang/bag-price-eda) |
+| 김관률 (20243692) | 데이터 수집 | [KGWRY/bag-price-eda-data-collection](https://github.com/KGWRY/bag-price-eda-data-collection) |
+| 김경택 (20231445) | 데이터 분석 | [TTaek000/bag-price-eda-analysis](https://github.com/TTaek000/bag-price-eda-analysis) |
 
 이 저장소는 조장이 관리하는 **통합 저장소**입니다. 수집과 분석을 각각 두 사람이 나눠 맡았고, 조장이 자기 코드를 작성한 뒤 팀원에게 받은 코드를 합쳐 전체 파이프라인을 만들었습니다. 분석에서는 경택이 파생변수와 기초 분석을, 조장이 주민부담률을 중심으로 한 핵심 분석과 견고성 점검을 맡았습니다.
 
